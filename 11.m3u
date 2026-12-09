@@ -2,10 +2,6 @@
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
 http://8.137.121.66:20241/608807420
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/600/index.m3u8?msisdn=20261208164126917d27e82d41423187b357e041232b4d&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261208164126&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=2409:8a00:6043:c7f1:8e57:aaa4:16d8:b991&SecurityKey=20261208164126&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=cdfe661c93af7e72ef8f6d915b8d0274&ddCalcu=4c7de2f00e8d6086b15c1993da6ff78ef7e2
-#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-http://112.85.93.6:7788/608807420
-#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
 http://49.70.189.165:60001/tsfile/live/0001_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
 http://110.72.81.210:808/hls/54/index.m3u8
@@ -22,15 +18,11 @@ http://173.208.212.130:8181/720p/cctv1.m3u8
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
 http://8.137.121.66:20241/630291707
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
-http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/1000/index.m3u8?msisdn=20261208164146f0b842833c2d43bab032ece2d2209d5b&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261208164146&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=2409:8a00:6043:c7f1:8e57:aaa4:16d8:b991&SecurityKey=20261208164146&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7814f3438088640555ed84f6f63c11f5&ddCalcu=57f8e110140cf03364f368f04888d6e45055
-#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
-http://112.85.93.6:7788/630291707
+http://110.72.102.138:808/hls/2/index.m3u8
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0121_2.m3u8?key=txiptv
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
-#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
-http://gaoyitv.6600.org:9901/tsfile/live/faacts/0121_2.m3u8?key=txiptv
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
 http://110.72.79.7:808/hls/2/index.m3u8
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
