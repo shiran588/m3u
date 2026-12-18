@@ -1,10 +1,5 @@
 #EXTM3U
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-<<<<<<< HEAD
-=======
-http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/600/index.m3u8?msisdn=202612171543245b5f6ee4e4d84f409af234cef22f627e&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261217154324&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=2409:8a00:6044:2b41:b99b:ef4a:61d7:88a8&SecurityKey=20261217154324&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ccd3fb3ea3cf10c1cddac6aa8d40b61d&ddCalcu=dc1ce6d1b380f04bd38eaaa36ccfa1d0dcc1
-#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
->>>>>>> 7ec906322dded97a2db2a893504265650410cd67
 http://49.70.189.165:60001/tsfile/live/0001_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
 http://45.192.97.170:8880/play/265867.m3u8
