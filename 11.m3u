@@ -1,31 +1,57 @@
 #EXTM3U
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-http://8.137.121.66:20241/608807420
-#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
 http://49.70.189.165:60001/tsfile/live/0001_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-http://110.72.81.210:808/hls/54/index.m3u8
+http://45.192.97.170:8880/play/265867.m3u8
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-http://110.72.79.7:808/hls/54/index.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-http://110.72.67.150:808/hls/54/index.m3u8
+http://8.138.7.223/so/tool/live/20261201111516_00001.m3u8
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-http://101.43.82.170:1234/608807420
+http://114.241.110.52:85/tsfile/live/1/1001_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-http://113.232.28.153:1234/608807420
+http://45.192.97.170:8880/play/98347.m3u8
 #EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
-http://173.208.212.130:8181/720p/cctv1.m3u8
-#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
-http://8.137.121.66:20241/630291707
-#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
-http://110.72.102.138:808/hls/2/index.m3u8
-#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
-http://gaoyitv.6600.org:9901/tsfile/live/faacts/0121_2.m3u8?key=txiptv
+http://45.192.97.170:8880/play/1577.m3u8
+#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
+http://45.192.97.170:8880/play/1645.m3u8
+#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
+https://ldncctvwbcdbd.a.bdydns.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8?b=200-2100
+#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
+http://120.76.248.139/live/bfgd/4200000488.m3u8
+#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
+http://go.kdsvip.top/ysp/cctv1
+#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
+http://45.192.97.170:8880/play/1610.m3u8
+#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv1
+#EXTINF:-1 group-title="央视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv1.jpg",CCTV1综合
+http://120.237.39.10:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
-http://110.72.79.7:808/hls/2/index.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
-http://110.72.67.150:808/hls/2/index.m3u8
+http://60.13.52.236:65500/newlive/live/hls/29/live.m3u8
 #EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
-http://113.232.28.153:1234/630291707
+http://218.104.239.114:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
+http://45.192.97.170:8880/play/347484.m3u8
+#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
+http://45.192.97.170:8880/play/265896.m3u8
+#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0121_2.m3u8?key=txiptv
+#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
+http://45.192.97.170:8880/play/98112.m3u8
+#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
+http://45.192.97.170:8880/play/1571.m3u8
+#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
+http://45.192.97.170:8880/play/1605.m3u8
+#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
+http://45.192.97.170:8880/play/1876.m3u8
+#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
+http://45.192.97.170:8880/play/1690.m3u8
+#EXTINF:-1 group-title="卫视直播" tvg-logo="http://www.tvyan.com/uploads/dianshi/liaoningtv.jpg",辽宁卫视
+http://206.187.210.30/sf/yt.php?l=0&type=play&id=lnws
+
+
